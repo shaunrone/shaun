@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1049304609745",
+    "project_id": "shaunpetcare",
+    "storage_bucket": "shaunpetcare.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1049304609745:android:4476774b8ecd71c99ea6f0",
+        "android_client_info": {
+          "package_name": "shaun.ron.shaunpetcare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwZ_8VjJfLWCCo4v_3ulchLgxmTwBAmzo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
