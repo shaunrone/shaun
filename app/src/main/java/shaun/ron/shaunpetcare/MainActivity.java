@@ -1,6 +1,12 @@
  package shaun.ron.shaunpetcare;
 
+import android.content.Intent;
+import android.media.MediaPlayer;
 import android.os.Bundle;
+import android.os.Handler;
+import android.view.animation.Animation;
+import android.view.animation.AnimationUtils;
+import android.widget.ImageView;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -9,6 +15,10 @@ import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
+
+    ImageView logoIv;
+    Animation animation;
+    MediaPlayer player;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -20,5 +30,23 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+
+        logoIv = findViewById(R.id.imageViewLogo);
+        animation = AnimationUtils.loadAnimation(this, R.anim.logo_anim);
+        animation.setDuration(3000);
+        logoIv.setAnimation(animation);
+        player = MediaPlayer.create(this, R.raw.logo_sfx);
+        player.start();
+        new Handler().postDelayed(new Runnable() {
+            @Override
+            public void run() {
+                Intent intent = new Intent(MainActivity.this, HomeActivity.class);
+                startActivity(intent);
+                finish();
+
+            }
+        }, 3500);
+
+
     }
 }
